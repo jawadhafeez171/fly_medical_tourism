@@ -31,6 +31,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     metadataBase: siteUrl ? new URL(siteUrl) : undefined,
     title: { default: t("title"), template: "%s | FlyMedical Tourism" },
     description: t("description"),
+    verification: { google: "HF5ahVaW_MWf8fRfUAbZbv-VnWM7dkoOi3gi2t8zmMo" },
   };
 }
 
