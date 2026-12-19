@@ -1,0 +1,7 @@
+packages:
+  - "."
+onlyBuiltDependencies:
+  - sharp
+  - "@parcel/watcher"
+  - "@swc/core"
+  - unrs-resolver

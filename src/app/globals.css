@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand */
+  --color-navy: #102a43;
+  --color-teal: #087f78;
+  --color-teal-deep: #05635e; /* button hover, and small teal text on tinted panels */
+  --color-gold: #c6a15b; /* decoration only on light backgrounds: too pale for text */
+  --color-antique: #b18a44;
+  --color-ivory: #faf8f3;
+  --color-slate: #475569;
+  --color-muted: #64748b;
+  --color-line: #dfe5e3;
+  /* Medical */
+  --color-glacier: #eaf4f8;
+  --color-mint: #ddf3ee;
+  --color-cloud: #fbfdfe;
+  /* Ayurveda and wellness */
+  --color-forest: #143d32;
+  --color-eucalyptus: #397665;
+  --color-sage: #a8bfa7;
+  --color-sand: #f1e8d8;
+  --color-alabaster: #fcfaf5;
+  /* Logo only */
+  --color-logo-blue: #0b3d91;
+  --color-logo-teal: #00a896;
+
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-logo: var(--font-montserrat), system-ui, sans-serif;
+  --radius-card: 1.25rem;
+  --radius-btn: 0.625rem;
+  --shadow-card: 0 8px 32px rgb(16 42 67 / 0.06);
+  --default-transition-duration: 250ms;
+}
+
+/* Sizes run from the mobile value at 390px to the desktop value at 1280px. */
+@layer base {
+  :root { --heading: var(--color-navy); --focus: var(--color-navy); }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ivory font-sans text-base text-slate antialiased lg:text-lg; line-height: 1.7; }
+  h1, h2, h3 { @apply font-display font-semibold text-balance; color: var(--heading); letter-spacing: -0.02em; }
+  h1 { font-size: clamp(2.25rem, 1.702rem + 2.247vw, 3.5rem); line-height: 1.1; }
+  h2 { font-size: clamp(1.875rem, 1.546rem + 1.348vw, 2.625rem); line-height: 1.2; }
+  h3 { @apply card-title; }
+  strong { font-weight: 700; color: var(--heading); }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+}
+
+@utility hero-title {
+  font-size: clamp(2.625rem, 1.803rem + 3.371vw, 4.5rem);
+  letter-spacing: -0.03em;
+}
+
+@utility card-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.375rem, 1.265rem + 0.449vw, 1.625rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--heading);
+}
+
+@utility flourish {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.14rem + 0.449vw, 1.5rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+@utility caption {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* Wellness headings turn forest green; dark panels turn headings and focus rings light. */
+@utility wellness { --heading: var(--color-forest); }
+@utility on-dark {
+  --heading: var(--color-ivory);
+  --focus: var(--color-gold);
+  color: var(--color-ivory);
+}
+
+@utility shell {
+  width: min(100% - 2.5rem, 80rem);
+  margin-inline: auto;
+  @media (min-width: 64rem) { width: min(100% - 8rem, 80rem); }
+}
+
+@utility section {
+  padding-block: 3.5rem;
+  @media (min-width: 64rem) { padding-block: 6rem; }
+}
+
+@utility card {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  background: white;
+  box-shadow: var(--shadow-card);
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.375rem;
+  padding: 0.75rem 1.75rem;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-btn);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 250ms, color 250ms, border-color 250ms;
+  &:focus-visible { border-radius: var(--radius-btn); }
+  &:disabled { opacity: 0.65; cursor: progress; }
+  @media (min-width: 64rem) { font-size: 1.0625rem; }
+}
+
+@utility btn-primary {
+  background: var(--color-teal);
+  color: white;
+  &:hover { background: var(--color-teal-deep); }
+}
+
+@utility btn-outline {
+  border-color: var(--heading);
+  color: var(--heading);
+  &:hover { background: var(--heading); color: white; }
+}
+
+/* For dark panels, where teal would sink into the background. */
+@utility btn-light {
+  background: var(--color-ivory);
+  color: var(--color-forest);
+  &:hover { background: var(--color-sand); }
+}
+
+@utility text-link {
+  font-weight: 600;
+  color: var(--color-teal);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+  &:hover { color: var(--color-teal-deep); text-decoration-thickness: 2px; }
+}
+
+@utility field {
+  width: 100%;
+  min-height: 3.375rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--color-muted);
+  border-radius: 0.625rem;
+  background: white;
+  color: var(--color-navy);
+  &[aria-invalid="true"] { border-color: #b42318; }
+}
+
+/* Short gold rule in place of a bullet. */
+@utility dash {
+  position: relative;
+  padding-left: 2.25rem;
+  &::before { content: ""; position: absolute; left: 0; top: 0.85em; width: 1.25rem; height: 1.5px; background: var(--color-gold); }
+}
+
+/* Icons keep a 1.5px line at every size. */
+.icon * { vector-effect: non-scaling-stroke; }
+
+/* One entrance, on the first screen of each page: the gold curve is drawn. */
+.curve-draw { animation: draw 1.4s 200ms cubic-bezier(0.6, 0, 0.2, 1) backwards; }
+@keyframes draw { from { clip-path: inset(0 -1rem 100%); } to { clip-path: inset(0 -1rem); } }
+
+.accordion-content { overflow: hidden; }
+.accordion-content[data-state="open"] { animation: open 320ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.accordion-content[data-state="closed"] { animation: close 220ms ease-in; }
+@keyframes open { from { height: 0; opacity: 0; } to { height: var(--radix-accordion-content-height); opacity: 1; } }
+@keyframes close { from { height: var(--radix-accordion-content-height); opacity: 1; } to { height: 0; opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
+
+/* Mobile menu: the panel unrolls from the header and its contents follow in order. */
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 250ms;
+  &:active { background: var(--color-mint); }
+  &:focus-visible { border-radius: 999px; }
+  & > span { height: 1.5px; border-radius: 2px; background: var(--color-navy); }
+  @media (min-width: 64rem) { display: none; }
+}
+.menu-button-close > span:first-of-type { transform: translateY(4.4px) rotate(45deg); animation: line-top 360ms cubic-bezier(0.6, 0, 0.2, 1); }
+.menu-button-close > span:last-of-type { transform: translateY(-4.4px) rotate(-45deg); animation: line-bottom 360ms cubic-bezier(0.6, 0, 0.2, 1); }
+@keyframes line-top { from { transform: none; } }
+@keyframes line-bottom { from { transform: none; } }
+
+.menu-panel[data-state="open"] { animation: unroll 460ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.menu-panel[data-state="closed"] { animation: unroll 240ms ease-in reverse forwards; }
+@keyframes unroll { from { clip-path: inset(0 0 100% 0 round 0 0 2rem 2rem); } to { clip-path: inset(0 round 0); } }
+.menu-rise { animation: rise 460ms calc(110ms + var(--i) * 50ms) cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }

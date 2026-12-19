@@ -1,0 +1,237 @@
+{
+  "brand": {
+    "tagline": "Beyond Borders. Better Healthcare."
+  },
+  "meta": {
+    "title": "FlyMedical Tourism: Beyond Borders. Better Healthcare.",
+    "description": "Plan medical treatment, dental care or a wellness stay in India with an advisor who helps you compare options and arrange the trip."
+  },
+  "nav": {
+    "label": "Main",
+    "treatments": "Treatments",
+    "dental": "Dental care",
+    "wellness": "Wellness",
+    "process": "Our process",
+    "enquire": "Talk to an advisor",
+    "popular": "Other main services",
+    "help": "Not sure where to start? We can help.",
+    "open": "Open menu",
+    "close": "Close menu",
+    "home": "FlyMedical Tourism home",
+    "skip": "Skip to content"
+  },
+  "home": {
+    "title": "Your health journey in India",
+    "intro": "Explore specialist and dental care, or plan a wellness retreat.",
+    "browse": "See treatments",
+    "servicesTitle": "Explore our services",
+    "servicesIntro": "Open a service to see the treatments you can ask about.",
+    "more": "More specialities",
+    "seeService": "Explore {service}",
+    "dentalSurgery": "See types of dental surgery",
+    "checkTitle": "Check these before you choose anyone",
+    "checkIntro": "Ask every hospital or clinic you consider, including the ones we suggest.",
+    "checks": [
+      {
+        "title": "Accreditation",
+        "text": "Ask for the certificate and check it with the body that issued it."
+      },
+      {
+        "title": "Doctor's registration",
+        "text": "Get the registration number and look it up with the medical or dental council."
+      },
+      {
+        "title": "Itemised estimate",
+        "text": "See what is included, what is not, and what could change the price."
+      },
+      {
+        "title": "Care after you return",
+        "text": "Agree who you call and who sees you if something goes wrong at home."
+      }
+    ],
+    "wellnessTitle": "Ayurveda and quiet places to rest",
+    "wellnessText": "Plan a stay for Ayurveda, yoga or meditation on its own. If you are having treatment too, your doctor should agree the timing first.",
+    "wellnessCta": "Explore wellness",
+    "gateMedical": "Medical treatments",
+    "gateMedicalText": "Specialist care, from joints and spine to heart and cancer.",
+    "gateDentalText": "Implants, gum surgery and other dental treatment.",
+    "gateWellnessText": "Ayurveda, yoga and meditation, at an easy pace.",
+    "gateDental": "Dental care",
+    "gateWellness": "Ayurveda & wellness",
+    "dentalCta": "Explore dental care"
+  },
+  "dentalTrips": {
+    "title": "How many visits will you need?",
+    "intro": "There is no fixed number. It depends on your condition, how you heal and the treatment you choose. Your dentist will advise you after an examination and X-rays.",
+    "oneTitle": "Some patients need one visit",
+    "oneText": "This may be possible when the problem can be treated and checked during the same stay.",
+    "single": {
+      "where": "In India",
+      "title": "One stay",
+      "text": "Examination, treatment and a check before you fly home."
+    },
+    "moreTitle": "Others need more than one",
+    "moreText": "This is common when bone or gums must heal before the next stage, as with many implants.",
+    "stages": [
+      {
+        "where": "In India",
+        "title": "First visit",
+        "text": "Examination, scans and the first stage of treatment."
+      },
+      {
+        "where": "At home",
+        "title": "Healing",
+        "text": "From weeks to several months, with reviews by video or with your own dentist."
+      },
+      {
+        "where": "In India",
+        "title": "Next visit",
+        "text": "The next stage, such as fitting final teeth. Some plans need further visits."
+      }
+    ],
+    "note": "Your plan can change once treatment starts, so choose flights you can move where possible."
+  },
+  "journey": {
+    "title": "From your first message to your return home",
+    "steps": [
+      {
+        "title": "Share your enquiry",
+        "text": "Tell us what you need and when you could travel. No medical records at this stage."
+      },
+      {
+        "title": "Review your options",
+        "text": "We go through hospitals or clinics, estimates and the questions to ask."
+      },
+      {
+        "title": "Arrange travel",
+        "text": "Plan your visa, flights, stay and companion around your treatment dates."
+      },
+      {
+        "title": "Prepare for your return",
+        "text": "Leave with your records, medicine list and follow-up appointments."
+      }
+    ]
+  },
+  "treatments": {
+    "title": "Treatments in India",
+    "intro": "Choose a service to see what it covers, how to plan the trip and what to ask.",
+    "list": "Treatments you can ask about",
+    "planning": "Planning your trip",
+    "questions": "Questions to take to your consultation",
+    "doctors": "Doctors",
+    "all": "All treatments",
+    "cta": "Ask about this service",
+    "ctaText": "Tell us what you need and when you could travel. An advisor will reply by email or phone.",
+    "note": "This page is general information. Only a doctor or dentist who has assessed you can say which treatment is right."
+  },
+  "dentalSurgeries": {
+    "title": "Types of dental surgery",
+    "intro": "See what each operation is for and how it can affect your trip.",
+    "travel": "Planning your trip:",
+    "safetyTitle": "Before any dental surgery,",
+    "safety": "tell the dentist about every medicine you take, especially blood thinners and medicines for bone loss, and about diabetes, heart conditions, pregnancy or smoking. Do not stop a medicine unless your doctor tells you to."
+  },
+  "wellness": {
+    "title": "Ayurveda & wellness",
+    "intro": "Time for traditional practices, in places that make it easy to slow down.",
+    "title2": "Choose your experience",
+    "items": [
+      {
+        "title": "Ayurveda",
+        "text": "Traditional therapies such as Abhyanga and Shirodhara, after a consultation with a qualified practitioner."
+      },
+      {
+        "title": "Yoga",
+        "text": "Gentle or more active styles, with teaching to suit your experience."
+      },
+      {
+        "title": "Meditation",
+        "text": "Guided practice and quiet time, from a few days to a longer stay."
+      },
+      {
+        "title": "Time in nature",
+        "text": "Walks, fresh air and fewer screens, in the hills or beside the water."
+      }
+    ],
+    "safety": "Wellness practices do not replace medical treatment. Tell the practitioner about any condition, pregnancy or medicine, and check with your doctor first.",
+    "cta": "Ask about a wellness stay",
+    "practicesTitle": "Explore traditional practices",
+    "practices": [
+      "Abhyanga",
+      "Shirodhara",
+      "Panchakarma"
+    ],
+    "practicesText": "Abhyanga is an oil massage, Shirodhara a gentle stream of oil over the forehead, and Panchakarma a longer programme planned by a practitioner."
+  },
+  "process": {
+    "title": "Our process",
+    "intro": "Four steps, with you deciding at each one.",
+    "bringTitle": "What to have ready",
+    "bring": [
+      "A short description of what you need",
+      "The months you could travel",
+      "Who might come with you",
+      "Any access, language or food needs"
+    ],
+    "homeTitle": "What to take home",
+    "home": [
+      "Discharge summary",
+      "Test results and scan files",
+      "Medication list",
+      "Follow-up appointments and a contact number"
+    ]
+  },
+  "enquiry": {
+    "title": "Tell us about your plans",
+    "intro": "Two short steps. An advisor will read your enquiry and reply.",
+    "step": "Step {step} of 2",
+    "interest": "What interests you?",
+    "medical": "Medical treatment",
+    "dental": "Dental care",
+    "wellness": "Wellness stay",
+    "service": "Which service?",
+    "serviceUnsure": "I'm not sure yet",
+    "timing": "When could you travel?",
+    "timings": {
+      "soon": "Within 3 months",
+      "later": "In 3 to 6 months",
+      "year": "More than 6 months away",
+      "unsure": "I don't know yet"
+    },
+    "continue": "Continue",
+    "back": "Back",
+    "contact": "How can we reach you?",
+    "name": "Full name",
+    "country": "Country of residence",
+    "email": "Email address",
+    "phone": "Phone or WhatsApp (optional)",
+    "message": "Anything else we should know? (optional)",
+    "messageHint": "Please leave out medical records and detailed health information for now.",
+    "consent": "I agree that FlyMedical Tourism may use these details to reply to my enquiry.",
+    "submit": "Send enquiry",
+    "sending": "Sending enquiry",
+    "sentTitle": "Enquiry sent",
+    "sentText": "Thank you. An advisor will reply to {email}.",
+    "failed": "Your enquiry was not sent. Your answers are still here, so please try again.",
+    "unavailable": "This form is not connected yet, so your enquiry was not sent.",
+    "challenge": "Please complete the security check, then send again.",
+    "emergency": "This form is not for emergencies. If you need urgent help, call your local emergency number.",
+    "errors": {
+      "name": "Enter your full name",
+      "country": "Enter the country you live in",
+      "email": "Enter an email address like name@example.com",
+      "consent": "Tick the box so we can reply to you",
+      "tooLong": "Please shorten this answer"
+    }
+  },
+  "footer": {
+    "text": "Medical, dental and wellness travel to India.",
+    "photos": "Photos are illustrative and do not show our partner hospitals, clinics or patients.",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "notFound": {
+    "title": "We can't find that page",
+    "text": "It may have moved. Try the list of treatments instead.",
+    "cta": "See treatments"
+  }
+}

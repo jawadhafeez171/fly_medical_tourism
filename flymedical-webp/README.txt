@@ -1,0 +1,2 @@
+Use photos/web for website images. Original PNGs are in photos/originals. Photography is AI-generated and illustrative. Screens are design references. Archive contains earlier drafts with unverified copy and sample prices. Verify all provider information and claims before publishing.
+Full-width WebP photos have no size suffix. Use -640 and -1024 variants for responsive layouts. The PNG originals are in the separate original ZIP.
